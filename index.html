@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LScale</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+        integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mona+Sans:ital,wght@0,200..900;1,200..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">
+                <span class="logo__icon">▮▮</span>
+                <span class="logo__text">LScale</span>
+            </div>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#">Solutions</a></li>
+                    <li><a href="#">Industries</a></li>
+                    <li><a href="#">How it works</a></li>
+                    <li><a href="#">About us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero__bg-grid"></div>
+        <div class="hero__bg-gradient"></div>
+
+        <div class="container hero__container">
+
+            <div class="hero__content">
+                <h1 class="hero__title">
+                    Never miss a call.<br>
+                    <span>Turn service requests into booked</span> jobs – 24/7
+                </h1>
+
+                <p class="hero__description">
+                    AI Employees answer calls, qualify requests, and book jobs automatically for service businesses.
+                </p>
+
+                <div class="hero__buttons">
+                    <a href="#" class="btn btn--primary">Create AI Employee</a>
+                    <a href="#" class="btn btn--secondary">Book a Demo</a>
+                </div>
+            </div>
+
+            <div class="hero__image">
+                <img src="./Images/girl.jpg" width="500" height="625" alt="AI Assistant">
+            </div>
+
+        </div>
+    </section>
+    <!-- HOW IT WORKS / VIDEO SECTION -->
+    <section class="demo">
+        <div class="container demo__container">
+
+            <div class="demo__header">
+                <h2 class="demo__title">
+                    See how LScale turns calls into booked jobs
+                </h2>
+                <p class="demo__subtitle">
+                    A real call flow showing how AI answers calls, qualifies service requests,
+                    schedules jobs, and hands everything off to your team automatically.
+                </p>
+            </div>
+
+            <div class="demo__video">
+                <img src="video-preview.png" alt="Video Preview">
+                <button class="play-button">
+                </button>
+            </div>
+
+        </div>
+    </section>
+    <!-- INDUSTRIES SECTION -->
+    <section class="industries">
+        <div class="container">
+
+            <div class="industries__header">
+                <div>
+                    <h2>Built for real service businesses</h2>
+                    <p>
+                        LScale adapts to how your industry handles calls, bookings,
+                        and service requests – without changing your existing workflows.
+                    </p>
+                </div>
+
+                <a href="#" class="btn btn--secondary">Book a Demo</a>
+            </div>
+
+
+            <div class="industries__grid">
+
+                <!-- Highlight Card -->
+                <div class="card card--highlight">
+                    <h3>What AI does:</h3>
+                    <ul>
+                        <li>Answers emergency and routine calls 24/7</li>
+                        <li>Asks the right questions to understand the issue</li>
+                        <li>Checks availability and schedules automatically</li>
+                    </ul>
+
+                    <a href="#" class="card__link">See HVAC call flow</a>
+                </div>
+
+
+                <!-- Regular Cards -->
+
+                <div class="card">
+                    <h3>Cleaning Services</h3>
+                    <p class="label">Pain</p>
+                    <p>High volume of repetitive booking calls slows down your team.</p>
+                    <p class="label">Outcome</p>
+                    <p>Higher booking rates with faster responses.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Home & Field Services</h3>
+                    <p class="label">Pain</p>
+                    <p>Front office overloaded with scheduling calls.</p>
+                    <p class="label">Outcome</p>
+                    <p>More requests handled automatically.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Hotels & Restaurants</h3>
+                    <p class="label">Pain</p>
+                    <p>Missed reservations during peak hours.</p>
+                    <p class="label">Outcome</p>
+                    <p>Fewer lost bookings and smoother experience.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Dental & Clinics</h3>
+                    <p class="label">Pain</p>
+                    <p>Unanswered calls lead to lost patients.</p>
+                    <p class="label">Outcome</p>
+                    <p>More confirmed appointments.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Other Service Businesses</h3>
+                    <p class="label">Pain</p>
+                    <p>Growing demand without capacity.</p>
+                    <p class="label">Outcome</p>
+                    <p>Scalable front desk without hiring more staff.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- STEPS SECTION -->
+    <section class="steps">
+        <div class="container">
+
+            <h2 class="section-title center">
+                This works in 3 simple steps
+            </h2>
+
+            <div class="steps__grid">
+
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>Calls & messages are received</h3>
+                    <p>Calls and messages are captured instantly, day or night.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>Requests are qualified & booked</h3>
+                    <p>Requests are qualified, details collected, and bookings made automatically.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>Bookings are sent to your system</h3>
+                    <p>Bookings and customer data are sent directly to your CRM or calendar.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- AUTOMATION DETAILS SECTION -->
+
+    <section class="automation">
+        <div class="container automation__container">
+
+            <!-- LEFT CONTENT -->
+            <div class="automation__content">
+                <h2>What happens once calls are booked automatically</h2>
+                <p class="automation__subtitle">
+                    Once calls are booked automatically, day-to-day operations become simpler and more predictable.
+                </p>
+
+                <div class="automation__features">
+                    <div class="feature">
+                        <h4>Missed requests</h4>
+                        <p>Every call, message, or service request is handled and logged — including after hours.</p>
+                    </div>
+
+                    <div class="feature">
+                        <h4>Overloaded front office</h4>
+                        <p>Calls, scheduling, and follow-ups are handled automatically so your team stays focused.</p>
+                    </div>
+                </div>
+
+                <a href="#" class="btn btn--primary">Create AI Employee</a>
+            </div>
+
+            <!-- RIGHT VISUAL -->
+            <div class="automation__visual">
+                <img src="workflow-visual.png" alt="Workflow process">
+            </div>
+
+        </div>
+    </section>
+    <section class="use-cases">
+        <div class="container">
+
+            <div class="use-cases__top">
+                <div>
+                    <h2 class="section-title">Use cases of AI Employees</h2>
+                    <p class="section-subtitle">
+                        AI Employees work as separate operational roles – each responsible
+                        for a specific part of your daily operations.
+                    </p>
+                </div>
+
+                <a href="#" class="btn btn--primary">Create AI Employee</a>
+            </div>
+
+            <div class="use-cases__grid">
+
+                <!-- Card 1 -->
+                <div class="use-card">
+                    <div class="use-card__image">
+                        <img src="frontdesk.png" alt="AI Front Desk">
+                    </div>
+
+                    <h3>AI Front Desk</h3>
+                    <span class="use-card__channels">Voice · Chat</span>
+
+                    <div class="use-card__divider"></div>
+
+                    <p class="use-card__label">This role handles</p>
+
+                    <ul>
+                        <li>Answers inbound calls and messages</li>
+                        <li>Captures customer requests and details</li>
+                        <li>Responds instantly, including after hours</li>
+                        <li>Follows your business rules and priorities</li>
+                    </ul>
+
+                    <div class="use-card__result">
+                        <strong>Result</strong>
+                        <p>No missed requests and faster response times</p>
+                    </div>
+                </div>
+
+
+                <!-- Card 2 -->
+                <div class="use-card">
+                    <div class="use-card__image">
+                        <img src="dispatcher.png" alt="AI Dispatcher">
+                    </div>
+
+                    <h3>AI Dispatcher</h3>
+                    <span class="use-card__channels">Phone · Messaging</span>
+
+                    <div class="use-card__divider"></div>
+
+                    <p class="use-card__label">This role handles</p>
+
+                    <ul>
+                        <li>Assigns jobs based on priority and location</li>
+                        <li>Routes work to the right technician</li>
+                        <li>Updates job and dispatch status automatically</li>
+                        <li>Notifies your team when action is needed</li>
+                    </ul>
+
+                    <div class="use-card__result">
+                        <strong>Result</strong>
+                        <p>Faster job assignment with less manual coordination</p>
+                    </div>
+                </div>
+
+
+                <!-- Card 3 -->
+                <div class="use-card">
+                    <div class="use-card__image">
+                        <img src="booking.png" alt="AI Booking">
+                    </div>
+
+                    <h3>AI Booking & Lead Capture</h3>
+                    <span class="use-card__channels">Phone · Chat · Email</span>
+
+                    <div class="use-card__divider"></div>
+
+                    <p class="use-card__label">This role handles</p>
+
+                    <ul>
+                        <li>Qualifies inbound requests and leads</li>
+                        <li>Books jobs or captures lead information</li>
+                        <li>Confirms appointments automatically</li>
+                        <li>Saves all data directly into your systems</li>
+                    </ul>
+
+                    <div class="use-card__result">
+                        <strong>Result</strong>
+                        <p>More confirmed bookings and higher lead conversion</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="results">
+        <div class="container">
+
+            <div class="results__wrapper">
+
+                <!-- LEFT SIDE -->
+                <div class="results__content">
+                    <h2 class="section-title">
+                        Operational results from <br> real service teams
+                    </h2>
+
+                    <p class="section-subtitle">
+                        Measured across live service operations, based on real calls,
+                        bookings, and revenue — not projections or assumptions.
+                    </p>
+
+                    <a href="#" class="btn btn--primary">Create AI Employee</a>
+
+                    <div class="results__trust">
+                        <div class="results__avatars">
+                            <img src="avatar1.png" alt="">
+                            <img src="avatar2.png" alt="">
+                            <img src="avatar3.png" alt="">
+                            <img src="avatar4.png" alt="">
+                        </div>
+
+                        <div class="results__rating">
+                            <img src="Images/stars.jpg" alt="stars">
+                            <span>Trusted by service businesses</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT SIDE -->
+                <div class="results__stats">
+
+                    <div class="stat-card stat-card--large">
+                        <span class="stat-label">Calls answered</span>
+                        <div class="stat-value">98%</div>
+                        <p class="stat-note">After hours and weekends</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-label">More booked jobs</span>
+                        <div class="stat-value">+43%</div>
+                        <p class="stat-note">From inbound requests</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-label">Recovered revenue</span>
+                        <div class="stat-value">$550k</div>
+                        <p class="stat-note">Previously missed calls</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section class="tools">
+        <div class="container">
+
+            <h2 class="section-title center">
+                Works with your existing tools
+            </h2>
+
+            <p class="section-subtitle center">
+                LScale connects to the tools your team already uses for scheduling,
+                dispatch, and customer management.
+            </p>
+
+            <!-- Tabs -->
+            <div class="tools__tabs">
+                <button class="tab active">CRM & Customer Management</button>
+                <button class="tab">Scheduling & Dispatch</button>
+                <button class="tab">Phone & Messaging</button>
+            </div>
+
+            <div class="tools__content">
+
+                <!-- LEFT -->
+                <div class="tools__info">
+                    <h3>CRM & Customer Management</h3>
+
+                    <p>
+                        All calls, messages, and customer requests are captured and saved in your CRM — with customer
+                        details and outcomes logged automatically.
+                    </p>
+
+                    <ul class="tools__list">
+                        <li>All interactions captured automatically</li>
+                        <li>One complete customer record</li>
+                        <li>No new tools to learn</li>
+                    </ul>
+
+                    <div class="tools__buttons">
+                        <a href="#" class="btn btn--primary">Create AI Employee</a>
+                        <a href="#" class="btn btn--secondary">Book a Demo</a>
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="tools__logos">
+                    <img src="logo1.png" alt="">
+                    <img src="logo2.png" alt="">
+                    <img src="logo3.png" alt="">
+                    <img src="logo4.png" alt="">
+                    <img src="logo5.png" alt="">
+                    <img src="logo6.png" alt="">
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer__top">
+
+                <!-- Left -->
+                <div class="footer__brand">
+                    <div class="logo">LScale</div>
+                    <p>
+                        AI Employees for service businesses that never sleep.
+                        Built around real calls, real workflows, and real revenue.
+                    </p>
+                </div>
+
+                <!-- Links -->
+                <div class="footer__links">
+                    <div>
+                        <h4>Solutions</h4>
+                        <a href="#">AI Front Desk</a>
+                        <a href="#">AI Dispatcher</a>
+                        <a href="#">AI Booking & Lead Capture</a>
+                    </div>
+
+                    <div>
+                        <h4>Industries</h4>
+                        <a href="#">Hotels & Restaurants</a>
+                        <a href="#">HVAC & Cleaning</a>
+                        <a href="#">Home & Field Services</a>
+                    </div>
+
+                    <div>
+                        <h4>Company</h4>
+                        <a href="#">How it works</a>
+                        <a href="#">About us</a>
+                    </div>
+                </div>
+
+                <!-- CTA Card -->
+                <div class="footer__cta">
+                    <h3>Hire Your AI Employee in 3 minutes</h3>
+                    <p>No setup. No risk. Start with after-hours calls.</p>
+                    <a href="#" class="btn btn--primary">Create AI Employee</a>
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2025. All rights reserved</p>
+
+                <div class="footer__legal">
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+</body>
+
+</html>
